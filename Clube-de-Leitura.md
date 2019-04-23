@@ -12,3 +12,5 @@ Próximos encontros:
 
 [A Startup Enxuta (Eric Ries)](https://www.amazon.com.br/startup-enxuta-Eric-Ries-ebook/dp/B00A3C4GAK/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2YHY8US7IY764&keywords=a+startup+enxuta+-+eric+ries&qid=1556030056&s=books&sprefix=a+start%2Cstripbooks%2C293&sr=1-1)
 
+## Sugestões de Livros
+
