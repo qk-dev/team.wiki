@@ -1,0 +1,1 @@
+Decidimos criar um clube de leitura para que o conhecimento possa ser difundido entre todos os membros da equipe.
