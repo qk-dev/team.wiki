@@ -2,7 +2,7 @@ Decidimos criar um clube de leitura para que o conhecimento possa ser difundido 
 
 ## Histórico de Leitura
 
-Atualmente Lendo: [Clean Code: A Handbook of Agile Software Craftsmanship (Robert C. Martin)](https://www.amazon.com.br/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882?tag=goog0ef-20&smid=A1ZZFT5FULY4LN&ascsubtag=go_726685122_49363357406_242624078159_aud-519888259198:pla-616144243613_c_)
+Atualmente Lendo: [Código limpo (Robert C. Martin)](https://www.amazon.com.br/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882?tag=goog0ef-20&smid=A1ZZFT5FULY4LN&ascsubtag=go_726685122_49363357406_242624078159_aud-519888259198:pla-616144243613_c_)
 
 Próximos encontros:
 * 03/05 (Sex) 16:00 (Cap 1, 2 e 3)
