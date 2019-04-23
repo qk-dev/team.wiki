@@ -1,1 +1,1 @@
-Welcome to the team wiki!
+Essa wiki foi criada com a intenção de nivelar o conhecimento, seja técnico ou não, de todos os participantes aqui inseridos. Assim como ser um Hub para ideias que possam ser aplicadas no nosso dia-a-dia
