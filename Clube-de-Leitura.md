@@ -14,3 +14,6 @@ Próximos encontros:
 
 ## Sugestões de Livros
 
+* Java efetivo
+* Não me faça pensar
+* O programador pragmático
