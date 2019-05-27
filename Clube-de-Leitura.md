@@ -4,9 +4,12 @@ Decidimos criar um clube de leitura para que o conhecimento possa ser difundido 
 
 Atualmente Lendo: [Código limpo (Robert C. Martin)](https://www.amazon.com.br/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882?tag=goog0ef-20&smid=A1ZZFT5FULY4LN&ascsubtag=go_726685122_49363357406_242624078159_aud-519888259198:pla-616144243613_c_)
 
-Próximos encontros:
+Encontros realizados:
 * 03/05 (Sex) 16:00 (Cap 1, 2 e 3)
-* 10/05 (Sex) 16:00 (Cap 4, 5 e 6)
+* 17/05 (Sex) 16:00 (Cap 4, 5 e 6)
+
+Próximos encontros:
+* 30/05 (Qui) 16:00 (Cap 7. 8 e 9)
 
 ## Próximo Livro
 
